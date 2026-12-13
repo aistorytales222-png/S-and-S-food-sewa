@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Restaurant | Night food delivery, 8 PM to 4 AM</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="sample">Sample design, not the official website</div>
+<nav><img src="images/logo.jpg" alt="The Restaurant logo"><div><a href="#about">About</a><a href="#combos">Combos</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div></nav>
+<header>
+<img src="images/logo.jpg" alt="The Restaurant logo">
+<p style="color:#ffe08a;margin-top:22px">Good coffee, good food, good mood</p>
+<h1>The Restaurant</h1>
+<p>Open 8 PM to 4 AM with free home delivery.<br>Order your midnight food right here.</p>
+<a class="btn green" href="#menu"><i class="fa-brands fa-whatsapp"></i> Order online</a><a class="btn" href="tel:+9779768951683">Call 9768951683</a>
+</header>
+<section id="about"><h2>About us</h2>
+<p>The Restaurant, by S and S Food Sewa, is your night kitchen. When other places close, we start cooking: pizza, momo, chowmin, snacks and combo sets, delivered to your home.</p>
+<div class="grid" style="margin-top:30px">
+<div class="box"><i class="fa-solid fa-moon"></i><h4>Night service</h4>8 PM to 4 AM</div>
+<div class="box"><i class="fa-solid fa-motorcycle"></i><h4>Free delivery</h4>Home delivery at no extra cost</div>
+<div class="box"><i class="fa-solid fa-utensils"></i><h4>Combo sets</h4>Food to share with friends and family</div>
+</div></section>
+<section id="how" style="background:var(--cream)"><h2>How to order</h2><div class="grid">
+<div class="box"><h4>1. Choose food</h4>Tap Add on anything you like.</div>
+<div class="box"><h4>2. Send on WhatsApp</h4>Add your address and send.</div>
+<div class="box"><h4>3. Get it at home</h4>We deliver to your door.</div></div></section>
+<section id="combos"><h2>Combo sets</h2><div class="grid" id="combo"></div></section>
+<section id="menu"><h2>Menu</h2><div class="grid" id="list"></div></section>
+<section id="gallery"><h2>Gallery</h2><div class="gal"><img src="images/hero.jpg" alt="The Restaurant hero"><img src="images/combo1000.jpg" alt="The Restaurant combo1000"><img src="images/combo1350.jpg" alt="The Restaurant combo1350"><img src="images/night.jpg" alt="The Restaurant night"><img src="images/pizza.jpg" alt="The Restaurant pizza"><img src="images/snacks.jpg" alt="The Restaurant snacks"><img src="images/momo.jpg" alt="The Restaurant momo"><img src="images/open.jpg" alt="The Restaurant open"></div></section>
+<section id="faq"><h2>Common questions</h2>
+<details><summary>When are you open?</summary>Every night service runs from 8 PM to 4 AM.</details>
+<details><summary>Is delivery free?</summary>Yes, home delivery is free.</details>
+<details><summary>How do I order?</summary>Use WhatsApp or call 9768951683.</details></section>
+<section id="contact"><h2>Contact us</h2>
+<div class="grid">
+<a class="box" href="https://wa.me/9779768951683" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color:#25d366"></i><h4>WhatsApp</h4>9768951683</a>
+<a class="box" href="tel:+9779768951683"><i class="fa-solid fa-phone"></i><h4>Call</h4>9768951683</a>
+<a class="box" href="https://www.instagram.com/therestaurant01/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" style="color:#d62976"></i><h4>Instagram</h4>@therestaurant01</a>
+<a class="box" href="https://www.facebook.com/profile.php?id=61596468142140" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook" style="color:#1877f2"></i><h4>Facebook</h4>S and S Food Sewa</a></div>
+<div class="form"><input id="nm" placeholder="Your name"><textarea id="ms" rows="4" placeholder="Your message"></textarea>
+<button class="btn green" onclick="send()"><i class="fa-brands fa-whatsapp"></i> Send message</button></div></section>
+<footer><p style="color:#f6b01e;font-size:1.3rem">Good Coffee, Good Food, Good Mood</p><p>The Restaurant, S and S Food Sewa</p><p>© 2026 All rights reserved</p></footer>
+<div id="cartBox" hidden><div class="ch"><span><i class="fa-solid fa-cart-shopping"></i> Your cart</span><button onclick="cartBox.hidden=true" aria-label="Close">×</button></div>
+<div id="items"></div><div class="cf"><b id="sumText">Total: Rs. 0</b><button onclick="clearCart()">Clear</button></div>
+<button class="go" onclick="order()"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</button></div>
+<div id="bar"><button id="total" onclick="cartBox.hidden=!cartBox.hidden" aria-label="Open cart"><i class="fa-solid fa-cart-shopping"></i><em id="count">0</em></button><button class="btn" onclick="order()"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</button></div>
+<button id="botbtn" aria-label="Open chat" onclick="botOpen()"><i class="fa-solid fa-robot"></i></button>
+<div id="bot" hidden><div class="bh"><span><i class="fa-solid fa-robot"></i> Food assistant</span><button onclick="bot.hidden=true" aria-label="Close">×</button></div>
+<div id="log"></div>
+<div class="quick"><button onclick="ask('Menu')">Menu</button><button onclick="ask('Combo')">Combos</button><button onclick="ask('Time')">Time</button><button onclick="ask('Delivery')">Delivery</button></div>
+<div class="bi"><input id="q" placeholder="Ask price, e.g. mix pizza" onkeydown="if(event.key==='Enter')ask(q.value)"><button onclick="ask(q.value)" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button></div></div>
+<script src="script.js"></script>
+</body>
+</html>
