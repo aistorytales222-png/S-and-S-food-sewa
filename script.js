@@ -64,7 +64,7 @@ function reply(t){
  if(has(/\bbye\b|good ?night/))return "Goodbye! We are open till 4 AM.";
  if(has(/time|open|close|kati baje/))return "We are open from 8 PM to 4 AM.";
  if(has(/deliver/))return "Home delivery is free. Please send your address on WhatsApp.";
- if(has(/location|address|where|kaha/))return "Please ask our location on WhatsApp: 9768951683.";
+ if(has(/location|address|where|kaha/))return "Our location on Google Maps: https://maps.app.goo.gl/fZJZ4dw3MunjZZAt6";
  if(has(/phone|number|contact|call/))return "Call or WhatsApp 9768951683.";
  if(has(/combo|set/))return list(combos.map(c=>[c[1],c[2]]));
  if(has(/fried|rice|momo/))return "Please ask the momo and rice price on WhatsApp: 9768951683."+(has(/momo/)?" Momo is also in our combo sets.":"");

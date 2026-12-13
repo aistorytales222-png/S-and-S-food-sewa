@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; frame-src https://www.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Restaurant | Night food delivery, 8 PM to 4 AM</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -10,7 +12,7 @@
 </head>
 <body>
 <div class="sample">Sample design, not the official website</div>
-<nav><img src="images/logo.jpg" alt="The Restaurant logo"><div><a href="#about">About</a><a href="#combos">Combos</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div></nav>
+<nav><img src="images/logo.jpg" alt="The Restaurant logo"><div><a href="#about">About</a><a href="#combos">Combos</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#find">Find us</a><a href="#contact">Contact</a></div></nav>
 <header>
 <img src="images/logo.jpg" alt="The Restaurant logo">
 <p style="color:#ffe08a;margin-top:22px">Good coffee, good food, good mood</p>
@@ -37,11 +39,7 @@
 <details><summary>Is delivery free?</summary>Yes, home delivery is free.</details>
 <details><summary>How do I order?</summary>Use WhatsApp or call 9768951683.</details></section>
 <section id="contact"><h2>Contact us</h2>
-<div class="grid">
-<a class="box" href="https://wa.me/9779768951683" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color:#25d366"></i><h4>WhatsApp</h4>9768951683</a>
-<a class="box" href="tel:+9779768951683"><i class="fa-solid fa-phone"></i><h4>Call</h4>9768951683</a>
-<a class="box" href="https://www.instagram.com/therestaurant01/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" style="color:#d62976"></i><h4>Instagram</h4>@therestaurant01</a>
-<a class="box" href="https://www.facebook.com/profile.php?id=61596468142140" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook" style="color:#1877f2"></i><h4>Facebook</h4>S and S Food Sewa</a></div>
+<div class="cwrap"><div><a class="cr" href="https://maps.app.goo.gl/fZJZ4dw3MunjZZAt6" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" style="background:#d81e18"></i><div><b>Location</b><span>Open in Google Maps</span></div></a><a class="cr" href="https://wa.me/9779768951683" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="background:#25d366"></i><div><b>WhatsApp</b><span>9768951683</span></div></a><a class="cr" href="tel:+9779768951683"><i class="fa-solid fa-phone" style="background:#f28a1b"></i><div><b>Call us</b><span>9768951683</span></div></a><a class="cr" href="https://www.instagram.com/therestaurant01/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" style="background:linear-gradient(45deg,#f9a825,#d62976,#5b51d8)"></i><div><b>Instagram</b><span>@therestaurant01</span></div></a><a class="cr" href="https://www.facebook.com/profile.php?id=61596468142140" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f" style="background:#1877f2"></i><div><b>Facebook</b><span>S and S Food Sewa</span></div></a><div class="cr"><i class="fa-solid fa-motorcycle" style="background:#b8480a"></i><div><b>Delivery</b><span>Free home delivery, 8 PM to 4 AM</span></div></div></div><div class="map" id="find"><iframe title="Restaurant location on Google Maps" src="https://www.google.com/maps?q=27.7181049,85.3556844&z=17&output=embed"></iframe></div></div>
 <div class="form"><input id="nm" placeholder="Your name"><textarea id="ms" rows="4" placeholder="Your message"></textarea>
 <button class="btn green" onclick="send()"><i class="fa-brands fa-whatsapp"></i> Send message</button></div></section>
 <footer><p style="color:#f6b01e;font-size:1.3rem">Good Coffee, Good Food, Good Mood</p><p>The Restaurant, S and S Food Sewa</p><p>© 2026 All rights reserved</p></footer>
